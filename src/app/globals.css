@@ -1,0 +1,207 @@
+:root {
+  --background: #e5e9ed;
+  --foreground: #171717;
+}
+
+html,
+body {
+  width: 100vw;
+  height: 100vh;
+  overflow-x: hidden;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  ::-webkit-scrollbar {
+    width: 12px;
+    height: 12px;
+    border-radius: 0px 8px 8px 0px;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background-color: #ccd2e3;
+    background-clip: padding-box;
+    border-radius: 8px;
+    border: 3px solid transparent;
+  }
+
+  ::-webkit-scrollbar-track {
+    background-color: white;
+    border-left: 1px solid #ccd2e3;
+    border-radius: 0px 8px 8px 0px;
+  }
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* AG Grid Drag Ghost - Dynamic height from grid config */
+.ag-dnd-ghost {
+  height: var(--ag-row-height, 30px) !important;
+  min-height: var(--ag-row-height, 30px) !important;
+  line-height: var(--ag-row-height, 30px) !important;
+  padding: 0 12px !important;
+  display: flex !important;
+  align-items: center !important;
+  background: white !important;
+  border: 2px solid #5e5adb !important;
+  border-radius: 4px !important;
+  box-shadow: 0 4px 12px rgba(94, 90, 219, 0.3) !important;
+  font-size: 13px !important;
+  white-space: nowrap !important;
+  pointer-events: none;
+}
+
+.ag-dnd-ghost-icon {
+  display: inline-flex !important;
+  align-items: center !important;
+  height: 100% !important;
+}
+
+/* Row hover effect */
+.ag-row:hover {
+  background-color: #f5f3ff !important;
+  transition: background-color 0.2s ease;
+}
+
+/* Prevent hover effect during drag operations */
+.ag-row.ag-row-dragging:hover,
+.ag-row.ag-row-drag-managed-dragging:hover {
+  background-color: transparent !important;
+}
+
+.ag-center-header .ag-header-cell-label,
+.ag-center-header .ag-header-cell-comp-wrapper {
+  justify-content: center;
+}
+
+.required-header .ag-header-cell-text::before {
+  content: '* ';
+  color: red;
+}
+
+/* Invalid cell styling for required fields */
+.ag-invalid-cell {
+  border: 1px solid #ef5350 !important;
+  /* Red border */
+  background-color: #ffebee !important;
+  /* Light red background */
+}
+
+.my-custom-editor-popup {
+  z-index: 9999 !important;
+  position: fixed !important;
+}
+
+.my-custom-editor-popup.flip-up {
+  transform: translateY(-100%);
+}
+
+.ag-cell:not(.ag-cell-inline-editing).cell-disabled {
+  background: #f5f5f5;
+  color: #9e9e9e;
+}
+
+/* Start - Custom Form.io tile layout */
+.form-builder-panel [ref='sidebar-container'] {
+  display: grid !important;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px !important;
+}
+
+.form-builder-panel .formcomponent {
+  display: flex !important;
+  flex-direction: column;
+  align-items: center;
+  text-align: center !important;
+  justify-content: center;
+  width: 100%;
+  padding: 5px 5px !important;
+  white-space: normal !important;
+  text-align: center;
+  border-radius: 8px !important;
+  line-height: 1.2;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  transition: all 0.2s ease-in-out;
+}
+
+.form-builder-panel .formcomponent i {
+  margin-right: 0 !important;
+  margin-bottom: 8px;
+  font-size: 24px;
+  display: block;
+}
+
+/* Custom Form.io tile layout - End*/
+
+/* Suppress cell focus border globally via CSS instead of suppressCellFocus: true.
+   suppressCellFocus: true breaks Shift+Click by causing full-row border. */
+.ag-cell:focus {
+  --ag-cell-focus-box-shadow: none !important;
+  --ag-cell-focus-border-color: transparent !important;
+  --ag-focus-shadow: none !important;
+  --ag-focus-border-color: transparent !important;
+  --ag-focus-outline-color: transparent !important;
+  --ag-focus-outline-width: 0px !important;
+  --ag-focus-outline-style: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  border-color: transparent !important;
+}
+
+/* Custom Range Selection styling for AG Grid Community */
+.ag-cell.custom-range-selected {
+  --custom-range-color: #2196f3;
+  --custom-range-bg: rgba(33, 150, 243, 0.15);
+
+  background-color: var(--custom-range-bg) !important;
+  z-index: 2 !important;
+  transition: background-color 0.12s ease;
+
+  /* Reset AG Grid native focus styles */
+  --ag-cell-focus-box-shadow: none !important;
+  --ag-cell-focus-border-color: transparent !important;
+  --ag-focus-shadow: none !important;
+  --ag-focus-border-color: transparent !important;
+  --ag-focus-outline-color: transparent !important;
+  --ag-focus-outline-width: 0px !important;
+  --ag-focus-outline-style: none !important;
+}
+
+/* Start cell is highlighted like all other cells in the range */
+
+/* Individual Edge Variable Overrides */
+.ag-cell.custom-range-selected.custom-range-top-edge {
+  /* Use real border-top so it sits exactly on the cell boundary */
+  border-top: 1px solid var(--custom-range-color) !important;
+  z-index: 3 !important;
+}
+
+.ag-cell.custom-range-selected.custom-range-bottom-edge {
+  /* Use real border-bottom so it sits exactly on the cell boundary */
+  border-bottom: 1px solid var(--custom-range-color) !important;
+  z-index: 3 !important;
+}
+
+.ag-cell.custom-range-selected.custom-range-left-edge {
+  border-left: 1px solid var(--custom-range-color) !important;
+  z-index: 3 !important;
+}
+
+.ag-cell.custom-range-selected.custom-range-right-edge {
+  border-right: 1px solid var(--custom-range-color) !important;
+  z-index: 3 !important;
+}

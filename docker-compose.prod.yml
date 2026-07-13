@@ -1,0 +1,7 @@
+services:
+  app:
+    environment:
+      - ENVIRONMENT=production
+    container_name: ai-admin-console-prod
+    restart: always
+    # You can add production-specific volumes or settings here

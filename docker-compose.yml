@@ -1,0 +1,27 @@
+services:
+  frontend:
+    #mem_limit: 4g
+    #mem_reservation: 512m
+    #memswap_limit: 4.5g
+    #cpus: '1'
+    build:
+      context: .
+      dockerfile: Dockerfile
+    volumes:
+      - .:/app/ai-admin-console:cached
+      - node_modules:/app/ai-admin-console/node_modules
+    networks:
+      - rag-network
+    ports:
+      - '80:80'
+      - '5173:5173'
+    init: true
+    #entrypoint: ["/bin/sh", "-c", "npm run dev"]
+    command: ['tail', '-f', '/dev/null']
+
+volumes:
+  node_modules:
+
+networks:
+  rag-network:
+    external: true

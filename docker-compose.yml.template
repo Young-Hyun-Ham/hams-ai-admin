@@ -1,0 +1,9 @@
+services:
+  frontend:
+    image: ${APP_IMAGE}
+    container_name: ai-admin-container-dev
+    #environment:
+    #ports:
+    #  - "8082:8082"
+    # restart and ENVIRONMENT are set in override files
+    # volumes can be added as needed

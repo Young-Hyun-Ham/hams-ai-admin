@@ -1,0 +1,29 @@
+#services:
+#  app:
+#    environment:
+#      - ENVIRONMENT=test
+#    container_name: ai-admin-console-test
+#    restart: unless-stopped
+# You can add test-specific volumes or settings here
+
+services:
+  frontend:
+    mem_limit: 4g
+    mem_reservation: 512m
+    memswap_limit: 4.5g
+    cpus: '1'
+    environment:
+      - ENVIRONMENT=test
+    image: docker.cyberlogitec.com/clt/ai-admin-console:latest # 빌드 대신 이미지 직접 사용
+    networks:
+      - rag-network
+    ports:
+      #- "80:80"
+      - '4173:3000'
+    init: true
+    entrypoint: ['/bin/sh', '-c', 'npm run build && npm start']
+    restart: unless-stopped
+
+networks:
+  rag-network:
+    external: true

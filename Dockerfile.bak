@@ -1,0 +1,24 @@
+FROM docker.cyberlogitec.com/node:latest
+RUN apt update && \ 
+ apt install -y bash less man-db sudo
+
+# Create a non-root user
+ARG USERNAME=node
+
+RUN echo $USERNAME ALL=\(root\) NOPASSWD:ALL > /etc/sudoers.d/$USERNAME \
+&& chmod 0440 /etc/sudoers.d/$USERNAME
+
+
+ENV DEVCONTAINER=true
+ENV CHOKIDAR_USEPOLLING=true
+ENV CHOKIDAR_INTERVAL=1000
+
+# Setup app directory
+WORKDIR /workspace/Workspace-AI/ai-admin-console
+
+# Install app dependencies
+COPY package*.json ./
+
+RUN npm install
+
+COPY . .

@@ -1,0 +1,852 @@
+{
+  "deployed": [
+    {
+      "id": "RTR-PROD-001",
+      "intent_id": "INT-001",
+      "router_name": "RTR-PROD-001",
+      "router_desc": "",
+      "stream_code": "CUS",
+      "biz_cls_cd": "BKD",
+      "dtl_cls_cd": "BKD_1001",
+      "version": "v1.0",
+      "flow_design": {
+        "nodes": [
+          {
+            "id": "START_NODE",
+            "type": "START",
+            "position": {
+              "x": 251.49099912723977,
+              "y": -100.70530163425636
+            },
+            "data": {
+              "label": "INT-001"
+            },
+            "width": 160,
+            "height": 67,
+            "selected": false,
+            "positionAbsolute": {
+              "x": 251.49099912723977,
+              "y": -100.70530163425636
+            },
+            "dragging": false
+          },
+          {
+            "id": "API_api1_1773197136220",
+            "type": "API",
+            "position": {
+              "x": 209.91050126916036,
+              "y": 5.267899746167927
+            },
+            "data": {
+              "label": "searchPnIReportItemListM1004",
+              "endpoint": "/searchPnIReportItemListM1004",
+              "id": "api1"
+            },
+            "width": 243,
+            "height": 95,
+            "selected": false,
+            "positionAbsolute": {
+              "x": 209.91050126916036,
+              "y": 5.267899746167927
+            },
+            "dragging": false
+          },
+          {
+            "id": "LOGIC_1773197149293",
+            "type": "LOGIC",
+            "position": {
+              "x": 191.25,
+              "y": 131.5
+            },
+            "data": {
+              "label": "Condition",
+              "endpoint": "",
+              "id": null
+            },
+            "width": 280,
+            "height": 128,
+            "selected": false,
+            "positionAbsolute": {
+              "x": 191.25,
+              "y": 131.5
+            },
+            "dragging": false
+          },
+          {
+            "id": "API_api2_1773197166434",
+            "type": "API",
+            "position": {
+              "x": 46.97531362060436,
+              "y": 385.9272173969714
+            },
+            "data": {
+              "label": "searchReportDetail",
+              "endpoint": "/searchReportDetail",
+              "id": "api2"
+            },
+            "width": 220,
+            "height": 95,
+            "selected": false,
+            "dragging": false
+          },
+          {
+            "id": "API_api3_1773197168134",
+            "type": "API",
+            "position": {
+              "x": 375.5327834030551,
+              "y": 386.05437022339066
+            },
+            "data": {
+              "label": "searchPnIReportItemListM1002",
+              "endpoint": "/searchPnIReportItemListM1002",
+              "id": "api3"
+            },
+            "width": 243,
+            "height": 95,
+            "selected": false,
+            "positionAbsolute": {
+              "x": 375.5327834030551,
+              "y": 386.05437022339066
+            },
+            "dragging": false
+          },
+          {
+            "id": "API_api7_1773197186749",
+            "type": "API",
+            "position": {
+              "x": 386.77586249373417,
+              "y": 551.8037556750984
+            },
+            "data": {
+              "label": "removeCargoEntry",
+              "endpoint": "/removeCargoEntry",
+              "id": "api7"
+            },
+            "width": 220,
+            "height": 95,
+            "selected": false,
+            "positionAbsolute": {
+              "x": 386.77586249373417,
+              "y": 551.8037556750984
+            },
+            "dragging": false
+          },
+          {
+            "id": "API_api5_1773197189274",
+            "type": "API",
+            "position": {
+              "x": 45.52865288341218,
+              "y": 564.6653559501498
+            },
+            "data": {
+              "label": "getCustomerAddress",
+              "endpoint": "/getCustomerAddress",
+              "id": "api5"
+            },
+            "width": 220,
+            "height": 95,
+            "selected": false,
+            "positionAbsolute": {
+              "x": 45.52865288341218,
+              "y": 564.6653559501498
+            },
+            "dragging": false
+          },
+          {
+            "id": "API_api5_1773305808994",
+            "type": "API",
+            "position": {
+              "x": 45.5259197272004,
+              "y": 730.8340892474666
+            },
+            "data": {
+              "label": "getCustomerAddress",
+              "endpoint": "/getCustomerAddress",
+              "id": "api5"
+            },
+            "width": 220,
+            "height": 95,
+            "selected": false,
+            "positionAbsolute": {
+              "x": 45.5259197272004,
+              "y": 730.8340892474666
+            },
+            "dragging": false
+          }
+        ],
+        "edges": [
+          {
+            "type": "circle",
+            "animated": false,
+            "markerEnd": {
+              "type": "arrowclosed",
+              "color": "#cbd5e1"
+            },
+            "style": {
+              "stroke": "#cbd5e1",
+              "strokeWidth": 2
+            },
+            "source": "START_NODE",
+            "sourceHandle": null,
+            "target": "API_api1_1773197136220",
+            "targetHandle": null,
+            "id": "reactflow__edge-START_NODE-API_api1_1773197136220"
+          },
+          {
+            "type": "circle",
+            "animated": false,
+            "markerEnd": {
+              "type": "arrowclosed",
+              "color": "#cbd5e1"
+            },
+            "style": {
+              "stroke": "#cbd5e1",
+              "strokeWidth": 2
+            },
+            "source": "API_api1_1773197136220",
+            "sourceHandle": null,
+            "target": "LOGIC_1773197149293",
+            "targetHandle": null,
+            "id": "reactflow__edge-API_api1_1773197136220-LOGIC_1773197149293"
+          },
+          {
+            "type": "circle",
+            "animated": false,
+            "markerEnd": {
+              "type": "arrowclosed",
+              "color": "#cbd5e1"
+            },
+            "style": {
+              "stroke": "#cbd5e1",
+              "strokeWidth": 2
+            },
+            "source": "LOGIC_1773197149293",
+            "sourceHandle": "true",
+            "target": "API_api2_1773197166434",
+            "targetHandle": null,
+            "label": "TRUE",
+            "id": "reactflow__edge-LOGIC_1773197149293true-API_api2_1773197166434"
+          },
+          {
+            "type": "circle",
+            "animated": false,
+            "markerEnd": {
+              "type": "arrowclosed",
+              "color": "#cbd5e1"
+            },
+            "style": {
+              "stroke": "#cbd5e1",
+              "strokeWidth": 2
+            },
+            "source": "LOGIC_1773197149293",
+            "sourceHandle": "false",
+            "target": "API_api3_1773197168134",
+            "targetHandle": null,
+            "label": "FALSE",
+            "id": "reactflow__edge-LOGIC_1773197149293false-API_api3_1773197168134"
+          },
+          {
+            "type": "circle",
+            "animated": false,
+            "markerEnd": {
+              "type": "arrowclosed",
+              "color": "#cbd5e1"
+            },
+            "style": {
+              "stroke": "#cbd5e1",
+              "strokeWidth": 2
+            },
+            "source": "API_api3_1773197168134",
+            "sourceHandle": null,
+            "target": "API_api7_1773197186749",
+            "targetHandle": null,
+            "id": "reactflow__edge-API_api3_1773197168134-API_api7_1773197186749"
+          },
+          {
+            "type": "circle",
+            "animated": false,
+            "markerEnd": {
+              "type": "arrowclosed",
+              "color": "#cbd5e1"
+            },
+            "style": {
+              "stroke": "#cbd5e1",
+              "strokeWidth": 2
+            },
+            "source": "API_api2_1773197166434",
+            "sourceHandle": null,
+            "target": "API_api5_1773197189274",
+            "targetHandle": null,
+            "id": "reactflow__edge-API_api2_1773197166434-API_api5_1773197189274"
+          },
+          {
+            "type": "circle",
+            "animated": false,
+            "markerEnd": {
+              "type": "arrowclosed",
+              "color": "#cbd5e1"
+            },
+            "style": {
+              "stroke": "#cbd5e1",
+              "strokeWidth": 2
+            },
+            "source": "API_api5_1773197189274",
+            "sourceHandle": null,
+            "target": "API_api5_1773305808994",
+            "targetHandle": null,
+            "id": "reactflow__edge-API_api5_1773197189274-API_api5_1773305808994"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "mappings": [],
+          "step_seq": 1,
+          "type_code": "API",
+          "api_defn_id": "api1",
+          "step_id": "API_api1_1773197136220",
+          "step_name": "searchPnIReportItemListM1004",
+          "step_description": "Step for searchPnIReportItemListM1004",
+          "output_ref": null,
+          "continue_on_error": "N",
+          "condition_expr": null,
+          "next_steps": [
+            {
+              "result": "default",
+              "next_step_seq": 2
+            }
+          ]
+        },
+        {
+          "mappings": [],
+          "step_seq": 2,
+          "type_code": "LOGIC",
+          "api_defn_id": "LOGIC_1773197149293",
+          "step_id": "LOGIC_1773197149293",
+          "step_name": "Condition",
+          "step_description": "Step for Condition",
+          "output_ref": null,
+          "continue_on_error": "N",
+          "condition_expr": null,
+          "next_steps": [
+            {
+              "result": "True",
+              "next_step_seq": 3
+            },
+            {
+              "result": "False",
+              "next_step_seq": 4
+            }
+          ]
+        },
+        {
+          "mappings": [
+            {
+              "sourceFieldId": "res_sts_1",
+              "sourceField": "status",
+              "sourceType": "String",
+              "targetFieldId": "req_vsl_2",
+              "targetField": "vslVoycode",
+              "targetType": "String",
+              "sourcePath": [
+                {
+                  "fieldId": "res_sts_1",
+                  "apiId": "api1",
+                  "dtoId": "PNIReportItemListM1004ResponseDto"
+                }
+              ],
+              "targetPath": [
+                {
+                  "fieldId": "req_vsl_2",
+                  "apiId": "api2",
+                  "dtoId": "SearchReportDetailRequestDto"
+                }
+              ]
+            },
+            {
+              "sourceFieldId": "res_sts_1",
+              "sourceField": "status",
+              "sourceType": "String",
+              "targetFieldId": "req_pod_1",
+              "targetField": "podCd",
+              "targetType": "String",
+              "sourcePath": [
+                {
+                  "fieldId": "res_sts_1",
+                  "apiId": "api1",
+                  "dtoId": "PNIReportItemListM1004ResponseDto"
+                }
+              ],
+              "targetPath": [
+                {
+                  "fieldId": "req_pod_1",
+                  "apiId": "api2",
+                  "dtoId": "SearchReportDetailRequestDto"
+                }
+              ]
+            }
+          ],
+          "step_seq": 3,
+          "type_code": "API",
+          "api_defn_id": "api2",
+          "step_id": "API_api2_1773197166434",
+          "step_name": "searchReportDetail",
+          "step_description": "Step for searchReportDetail",
+          "output_ref": null,
+          "continue_on_error": "N",
+          "condition_expr": null,
+          "next_steps": [
+            {
+              "result": "default",
+              "next_step_seq": 6
+            }
+          ]
+        },
+        {
+          "mappings": [],
+          "step_seq": 4,
+          "type_code": "API",
+          "api_defn_id": "api3",
+          "step_id": "API_api3_1773197168134",
+          "step_name": "searchPnIReportItemListM1002",
+          "step_description": "Step for searchPnIReportItemListM1002",
+          "output_ref": null,
+          "continue_on_error": "N",
+          "condition_expr": null,
+          "next_steps": [
+            {
+              "result": "default",
+              "next_step_seq": 5
+            }
+          ]
+        },
+        {
+          "mappings": [],
+          "step_seq": 5,
+          "type_code": "API",
+          "api_defn_id": "api7",
+          "step_id": "API_api7_1773197186749",
+          "step_name": "remove",
+          "step_description": "remove  desc",
+          "output_ref": null,
+          "continue_on_error": "N",
+          "condition_expr": null,
+          "next_steps": [
+            {
+              "result": "default",
+              "next_step_seq": 8
+            }
+          ]
+        },
+        {
+          "mappings": [
+            {
+              "source": "tags[].tagName",
+              "target": "customerId",
+              "sourcePath": [
+                {
+                  "fieldId": "res_tags_2",
+                  "apiId": "api2",
+                  "dtoId": "SearchReportDetailResponseDto",
+                  "type": "List",
+                  "index": "0"
+                },
+                {
+                  "fieldId": "res_tag_nm_1",
+                  "apiId": "api2",
+                  "dtoId": "SearchReportDetailResponseDto"
+                }
+              ],
+              "targetPath": [
+                {
+                  "fieldId": "req_cus_1",
+                  "apiId": "api5",
+                  "dtoId": "SearchReportDetailRequestDto"
+                }
+              ]
+            },
+            {
+              "sourceFieldId": "res_tag_nm_1",
+              "sourceField": "tags[].tagName",
+              "sourceType": "String",
+              "targetFieldId": "req_cus_1",
+              "targetField": "customerId",
+              "targetType": "String",
+              "sourcePath": [
+                {
+                  "fieldId": "res_tags_2",
+                  "apiId": "api2",
+                  "dtoId": "SearchReportDetailResponseDto",
+                  "type": "List",
+                  "index": "0"
+                },
+                {
+                  "fieldId": "res_tag_nm_1",
+                  "apiId": "api2",
+                  "dtoId": "SearchReportDetailResponseDto"
+                }
+              ],
+              "targetPath": [
+                {
+                  "fieldId": "req_cus_1",
+                  "apiId": "api5",
+                  "dtoId": "SearchReportDetailRequestDto"
+                }
+              ]
+            }
+          ],
+          "step_seq": 6,
+          "type_code": "API",
+          "api_defn_id": "api5",
+          "step_id": "API_api5_1773197189274",
+          "step_name": "getCustomerAddress",
+          "step_description": "Step for getCustomerAddress",
+          "output_ref": null,
+          "continue_on_error": "N",
+          "condition_expr": null,
+          "next_steps": [
+            {
+              "result": "default",
+              "next_step_seq": 7
+            }
+          ]
+        },
+        {
+          "mappings": [],
+          "step_seq": 7,
+          "type_code": "API",
+          "api_defn_id": "api5",
+          "step_id": "API_api5_1773305808994",
+          "step_name": "getCustomerAddress",
+          "step_description": "Step for getCustomerAddress",
+          "output_ref": null,
+          "continue_on_error": "N",
+          "condition_expr": null,
+          "next_steps": [
+            {
+              "result": "default",
+              "next_step_seq": 8
+            }
+          ]
+        },
+        {
+          "step_seq": 8,
+          "type_code": "END",
+          "api_defn_id": "summary API",
+          "step_id": "STEP-END",
+          "step_name": "End",
+          "step_description": "Terminal step",
+          "output_ref": null,
+          "continue_on_error": "N",
+          "condition_expr": null,
+          "next_steps": [],
+          "mappings": []
+        }
+      ],
+      "status": "Deployed",
+      "deployed_at": "2026-03-20T03:55:48.412Z",
+      "updated_at": "2026-03-20T03:55:48.412Z"
+    },
+    {
+      "id": "RTR-PROD-002",
+      "intent_id": "INT-001",
+      "version": "v1.1",
+      "router_name": "RTR-PROD-001",
+      "flow_design": {
+        "nodes": [
+          {
+            "id": "START_NODE",
+            "type": "START",
+            "position": {
+              "x": 283.7965335833926,
+              "y": -288.0047943318188
+            },
+            "data": {
+              "label": "INT-001"
+            },
+            "width": 160,
+            "height": 67,
+            "selected": false,
+            "positionAbsolute": {
+              "x": 283.7965335833926,
+              "y": -288.0047943318188
+            },
+            "dragging": false
+          },
+          {
+            "id": "API_api1_1773652855450",
+            "type": "API",
+            "position": {
+              "x": 241.73970669216578,
+              "y": -167.45180893612888
+            },
+            "data": {
+              "label": "searchPnIReportItemListM1004",
+              "endpoint": "/searchPnIReportItemListM1004",
+              "id": "api1"
+            },
+            "width": 243,
+            "height": 95,
+            "selected": false,
+            "positionAbsolute": {
+              "x": 241.73970669216578,
+              "y": -167.45180893612888
+            },
+            "dragging": false
+          },
+          {
+            "id": "LOGIC_1773652872456",
+            "type": "LOGIC",
+            "position": {
+              "x": 223.51454500256722,
+              "y": -35.31115377088523
+            },
+            "data": {
+              "label": "Condition",
+              "endpoint": "",
+              "id": null
+            },
+            "width": 280,
+            "height": 128,
+            "selected": false,
+            "positionAbsolute": {
+              "x": 223.51454500256722,
+              "y": -35.31115377088523
+            },
+            "dragging": false
+          },
+          {
+            "id": "API_api2_1773652919698",
+            "type": "API",
+            "position": {
+              "x": 74.23061723579741,
+              "y": 146.5126428579017
+            },
+            "data": {
+              "label": "searchReportDetail",
+              "endpoint": "/searchReportDetail",
+              "id": "api2"
+            },
+            "width": 220,
+            "height": 95,
+            "selected": false,
+            "positionAbsolute": {
+              "x": 74.23061723579741,
+              "y": 146.5126428579017
+            },
+            "dragging": false
+          },
+          {
+            "id": "API_api3_1773652922266",
+            "type": "API",
+            "position": {
+              "x": 375.4411121362566,
+              "y": 144.77154173130944
+            },
+            "data": {
+              "label": "searchPnIReportItemListM1002",
+              "endpoint": "/searchPnIReportItemListM1002",
+              "id": "api3"
+            },
+            "width": 243,
+            "height": 95,
+            "selected": false,
+            "positionAbsolute": {
+              "x": 375.4411121362566,
+              "y": 144.77154173130944
+            },
+            "dragging": false
+          },
+          {
+            "id": "API_api5_1773652969413",
+            "type": "API",
+            "position": {
+              "x": 73.36006667250143,
+              "y": 299.72954199801956
+            },
+            "data": {
+              "label": "getCustomerAddress",
+              "endpoint": "/getCustomerAddress",
+              "id": "api5"
+            },
+            "width": 220,
+            "height": 95,
+            "selected": false,
+            "positionAbsolute": {
+              "x": 73.36006667250143,
+              "y": 299.72954199801956
+            },
+            "dragging": false
+          },
+          {
+            "id": "API_api7_1773652972283",
+            "type": "API",
+            "position": {
+              "x": 387.62882002240224,
+              "y": 300.60009256131565
+            },
+            "data": {
+              "label": "removeCargoEntry",
+              "endpoint": "/removeCargoEntry",
+              "id": "api7"
+            },
+            "width": 220,
+            "height": 95,
+            "selected": false,
+            "positionAbsolute": {
+              "x": 387.62882002240224,
+              "y": 300.60009256131565
+            },
+            "dragging": false
+          },
+          {
+            "id": "API_api6_1773652993220",
+            "type": "API",
+            "position": {
+              "x": 43.76134752043322,
+              "y": 457.2991939546179
+            },
+            "data": {
+              "label": "updateVesselInfo",
+              "endpoint": "/updateVesselInfo",
+              "id": "api6"
+            },
+            "width": 220,
+            "height": 95,
+            "selected": false,
+            "positionAbsolute": {
+              "x": 43.76134752043322,
+              "y": 457.2991939546179
+            },
+            "dragging": false
+          }
+        ],
+        "edges": [
+          {
+            "type": "circle",
+            "animated": false,
+            "markerEnd": {
+              "type": "arrowclosed",
+              "color": "#cbd5e1"
+            },
+            "style": {
+              "stroke": "#cbd5e1",
+              "strokeWidth": 2
+            },
+            "source": "START_NODE",
+            "sourceHandle": null,
+            "target": "API_api1_1773652855450",
+            "targetHandle": null,
+            "id": "reactflow__edge-START_NODE-API_api1_1773652855450"
+          },
+          {
+            "type": "circle",
+            "animated": false,
+            "markerEnd": {
+              "type": "arrowclosed",
+              "color": "#cbd5e1"
+            },
+            "style": {
+              "stroke": "#cbd5e1",
+              "strokeWidth": 2
+            },
+            "source": "API_api1_1773652855450",
+            "sourceHandle": null,
+            "target": "LOGIC_1773652872456",
+            "targetHandle": null,
+            "id": "reactflow__edge-API_api1_1773652855450-LOGIC_1773652872456"
+          },
+          {
+            "type": "circle",
+            "animated": false,
+            "markerEnd": {
+              "type": "arrowclosed",
+              "color": "#cbd5e1"
+            },
+            "style": {
+              "stroke": "#cbd5e1",
+              "strokeWidth": 2
+            },
+            "source": "LOGIC_1773652872456",
+            "sourceHandle": "true",
+            "target": "API_api2_1773652919698",
+            "targetHandle": null,
+            "label": "TRUE",
+            "id": "reactflow__edge-LOGIC_1773652872456true-API_api2_1773652919698"
+          },
+          {
+            "type": "circle",
+            "animated": false,
+            "markerEnd": {
+              "type": "arrowclosed",
+              "color": "#cbd5e1"
+            },
+            "style": {
+              "stroke": "#cbd5e1",
+              "strokeWidth": 2
+            },
+            "source": "LOGIC_1773652872456",
+            "sourceHandle": "false",
+            "target": "API_api3_1773652922266",
+            "targetHandle": null,
+            "label": "FALSE",
+            "id": "reactflow__edge-LOGIC_1773652872456false-API_api3_1773652922266"
+          },
+          {
+            "type": "circle",
+            "animated": false,
+            "markerEnd": {
+              "type": "arrowclosed",
+              "color": "#cbd5e1"
+            },
+            "style": {
+              "stroke": "#cbd5e1",
+              "strokeWidth": 2
+            },
+            "source": "API_api2_1773652919698",
+            "sourceHandle": null,
+            "target": "API_api5_1773652969413",
+            "targetHandle": null,
+            "id": "reactflow__edge-API_api2_1773652919698-API_api5_1773652969413"
+          },
+          {
+            "type": "circle",
+            "animated": false,
+            "markerEnd": {
+              "type": "arrowclosed",
+              "color": "#cbd5e1"
+            },
+            "style": {
+              "stroke": "#cbd5e1",
+              "strokeWidth": 2
+            },
+            "source": "API_api3_1773652922266",
+            "sourceHandle": null,
+            "target": "API_api7_1773652972283",
+            "targetHandle": null,
+            "id": "reactflow__edge-API_api3_1773652922266-API_api7_1773652972283"
+          },
+          {
+            "type": "circle",
+            "animated": false,
+            "markerEnd": {
+              "type": "arrowclosed",
+              "color": "#cbd5e1"
+            },
+            "style": {
+              "stroke": "#cbd5e1",
+              "strokeWidth": 2
+            },
+            "source": "API_api5_1773652969413",
+            "sourceHandle": null,
+            "target": "API_api6_1773652993220",
+            "targetHandle": null,
+            "id": "reactflow__edge-API_api5_1773652969413-API_api6_1773652993220"
+          }
+        ],
+        "nodeConfigs": {}
+      },
+      "updatedAt": "2026-03-16T09:23:40.217Z"
+    }
+  ]
+}
